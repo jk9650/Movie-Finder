@@ -1,0 +1,41 @@
+body {
+  font-family: Arial;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.search-box {
+  margin: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ff3d3d;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+#movieContainer {
+  /* display: flex; */
+  margin-top: 30px;
+}
+
+.movie-card {
+  display: flex;
+  background: #222;
+  padding: 20px;
+  width: 300px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.movie-card img {
+  width: 100%;
+}
